@@ -74,7 +74,7 @@
 <div align="center">
 
 <a href="https://github.com/ZFDX55"><img src="https://img.shields.io/badge/GitHub-ZFDX55-7aa2f7?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
-<a href="mailto:ziadzfdx55@gmail.com"><img src="https://img.shields.io/badge/Email-ziadzfds55%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:ziadzfdx55@gmail.com"><img src="https://img.shields.io/badge/Email-ziadzfdx55%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
