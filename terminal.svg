@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+text{font-family:"Courier New",Courier,monospace;font-size:16px;white-space:pre}
+
+.prompt{fill:#7aa2f7;font-weight:bold} .cmd{fill:#c0caf5} .rm{fill:#f7768e}
+.o1{fill:#7dcfff} .o2{fill:#a9b1d6} .q{fill:#bb9af7} .item{fill:#c0caf5} .ok{fill:#9ece6a;font-weight:bold}
+g text{}
+@keyframes k_a1p{0.000%{opacity:0}1.000%{opacity:0}1.033%{opacity:1}100.000%{opacity:1}}
+#a1p{animation:k_a1p 30.0s linear infinite;}
+@keyframes k_ca1r{0.000%{width:0}2.667%{width:0;animation-timing-function:steps(20,end)}8.000%{width:194.0px}100.000%{width:194.0px}}
+#ca1r{animation:k_ca1r 30.0s linear infinite;}
+@keyframes k_barbg{0.000%{opacity:0}9.667%{opacity:0}9.700%{opacity:1}100.000%{opacity:1}}
+#barbg{animation:k_barbg 30.0s linear infinite;}
+@keyframes k_bar{0.000%{width:0}9.667%{width:0;animation-timing-function:steps(24,end)}20.333%{width:298px}100.000%{width:298px}}
+#bar{animation:k_bar 30.0s linear infinite;}
+@keyframes k_tk0{0.000%{opacity:0}9.667%{opacity:0}9.700%{opacity:1}10.333%{opacity:1}10.367%{opacity:0}100.000%{opacity:0}}
+#tk0{animation:k_tk0 30.0s linear infinite;}
+@keyframes k_tk1{0.000%{opacity:0}10.333%{opacity:0}10.367%{opacity:1}11.000%{opacity:1}11.033%{opacity:0}100.000%{opacity:0}}
+#tk1{animation:k_tk1 30.0s linear infinite;}
+@keyframes k_tk2{0.000%{opacity:0}11.000%{opacity:0}11.033%{opacity:1}11.667%{opacity:1}11.700%{opacity:0}100.000%{opacity:0}}
+#tk2{animation:k_tk2 30.0s linear infinite;}
+@keyframes k_tk3{0.000%{opacity:0}11.667%{opacity:0}11.700%{opacity:1}12.333%{opacity:1}12.367%{opacity:0}100.000%{opacity:0}}
+#tk3{animation:k_tk3 30.0s linear infinite;}
+@keyframes k_tk4{0.000%{opacity:0}12.333%{opacity:0}12.367%{opacity:1}13.000%{opacity:1}13.033%{opacity:0}100.000%{opacity:0}}
+#tk4{animation:k_tk4 30.0s linear infinite;}
+@keyframes k_tk5{0.000%{opacity:0}13.000%{opacity:0}13.033%{opacity:1}13.667%{opacity:1}13.700%{opacity:0}100.000%{opacity:0}}
+#tk5{animation:k_tk5 30.0s linear infinite;}
+@keyframes k_tk6{0.000%{opacity:0}13.667%{opacity:0}13.700%{opacity:1}14.333%{opacity:1}14.367%{opacity:0}100.000%{opacity:0}}
+#tk6{animation:k_tk6 30.0s linear infinite;}
+@keyframes k_tk7{0.000%{opacity:0}14.333%{opacity:0}14.367%{opacity:1}15.000%{opacity:1}15.033%{opacity:0}100.000%{opacity:0}}
+#tk7{animation:k_tk7 30.0s linear infinite;}
+@keyframes k_tk8{0.000%{opacity:0}15.000%{opacity:0}15.033%{opacity:1}15.667%{opacity:1}15.700%{opacity:0}100.000%{opacity:0}}
+#tk8{animation:k_tk8 30.0s linear infinite;}
+@keyframes k_tk9{0.000%{opacity:0}15.667%{opacity:0}15.700%{opacity:1}16.333%{opacity:1}16.367%{opacity:0}100.000%{opacity:0}}
+#tk9{animation:k_tk9 30.0s linear infinite;}
+@keyframes k_tk10{0.000%{opacity:0}16.333%{opacity:0}16.367%{opacity:1}17.000%{opacity:1}17.033%{opacity:0}100.000%{opacity:0}}
+#tk10{animation:k_tk10 30.0s linear infinite;}
+@keyframes k_tk11{0.000%{opacity:0}17.000%{opacity:0}17.033%{opacity:1}17.667%{opacity:1}17.700%{opacity:0}100.000%{opacity:0}}
+#tk11{animation:k_tk11 30.0s linear infinite;}
+@keyframes k_tk12{0.000%{opacity:0}17.667%{opacity:0}17.700%{opacity:1}18.333%{opacity:1}18.367%{opacity:0}100.000%{opacity:0}}
+#tk12{animation:k_tk12 30.0s linear infinite;}
+@keyframes k_tk13{0.000%{opacity:0}18.333%{opacity:0}18.367%{opacity:1}19.000%{opacity:1}19.033%{opacity:0}100.000%{opacity:0}}
+#tk13{animation:k_tk13 30.0s linear infinite;}
+@keyframes k_tk14{0.000%{opacity:0}19.000%{opacity:0}19.033%{opacity:1}19.667%{opacity:1}19.700%{opacity:0}100.000%{opacity:0}}
+#tk14{animation:k_tk14 30.0s linear infinite;}
+@keyframes k_tk15{0.000%{opacity:0}19.667%{opacity:0}19.700%{opacity:1}20.333%{opacity:1}20.367%{opacity:0}100.000%{opacity:0}}
+#tk15{animation:k_tk15 30.0s linear infinite;}
+@keyframes k_o1{0.000%{opacity:0}21.333%{opacity:0}21.367%{opacity:1}100.000%{opacity:1}}
+#o1{animation:k_o1 30.0s linear infinite;}
+@keyframes k_o2{0.000%{opacity:0}23.667%{opacity:0}23.700%{opacity:1}100.000%{opacity:1}}
+#o2{animation:k_o2 30.0s linear infinite;}
+@keyframes k_a2p{0.000%{opacity:0}26.667%{opacity:0}26.700%{opacity:1}100.000%{opacity:1}}
+#a2p{animation:k_a2p 30.0s linear infinite;}
+@keyframes k_ca2r{0.000%{width:0}27.667%{width:0;animation-timing-function:steps(5,end)}29.333%{width:50.0px}100.000%{width:50.0px}}
+#ca2r{animation:k_ca2r 30.0s linear infinite;}
+@keyframes k_gA{0.000%{opacity:1}31.000%{opacity:1}31.033%{opacity:0}100.000%{opacity:0}}
+#gA{animation:k_gA 30.0s linear infinite;}
+@keyframes k_b1p{0.000%{opacity:0}31.167%{opacity:0}31.200%{opacity:1}100.000%{opacity:1}}
+#b1p{animation:k_b1p 30.0s linear infinite;}
+@keyframes k_cb1r{0.000%{width:0}34.333%{width:0;animation-timing-function:steps(18,end)}39.333%{width:174.8px}100.000%{width:174.8px}}
+#cb1r{animation:k_cb1r 30.0s linear infinite;}
+@keyframes k_dq{0.000%{opacity:0}41.333%{opacity:0}41.367%{opacity:1}100.000%{opacity:1}}
+#dq{animation:k_dq 30.0s linear infinite;}
+@keyframes k_dbar{0.000%{opacity:0;transform:translateY(0);fill:#283457}43.667%{opacity:0;transform:translateY(0);fill:#283457}43.700%{opacity:1;transform:translateY(0);fill:#283457}46.667%{opacity:1;transform:translateY(0);fill:#283457}46.700%{opacity:1;transform:translateY(24px);fill:#283457}50.333%{opacity:1;transform:translateY(24px);fill:#283457}50.367%{opacity:1;transform:translateY(24px);fill:#7aa2f7}51.000%{opacity:1;transform:translateY(24px);fill:#7aa2f7}51.033%{opacity:1;transform:translateY(24px);fill:#1f3a2c}100.000%{opacity:1;transform:translateY(24px);fill:#1f3a2c}}
+#dbar{animation:k_dbar 30.0s linear infinite;}
+@keyframes k_dptr{0.000%{opacity:0;transform:translateY(0)}43.667%{opacity:0;transform:translateY(0)}43.700%{opacity:1;transform:translateY(0)}46.667%{opacity:1;transform:translateY(0)}46.700%{opacity:1;transform:translateY(24px)}100.000%{opacity:1;transform:translateY(24px)}}
+#dptr{animation:k_dptr 30.0s linear infinite;}
+@keyframes k_di0{0.000%{opacity:0}42.000%{opacity:0}42.033%{opacity:1}51.167%{opacity:1}51.200%{opacity:0.35}100.000%{opacity:0.35}}
+#di0{animation:k_di0 30.0s linear infinite;}
+@keyframes k_di1{0.000%{opacity:0;fill:#c0caf5}42.500%{opacity:0;fill:#c0caf5}42.533%{opacity:1;fill:#c0caf5}51.000%{opacity:1;fill:#c0caf5}51.033%{opacity:1;fill:#9ece6a}100.000%{opacity:1;fill:#9ece6a}}
+#di1{animation:k_di1 30.0s linear infinite;}
+@keyframes k_dck{0.000%{opacity:0}51.167%{opacity:0}51.200%{opacity:1}100.000%{opacity:1}}
+#dck{animation:k_dck 30.0s linear infinite;}
+@keyframes k_di2{0.000%{opacity:0}43.000%{opacity:0}43.033%{opacity:1}51.167%{opacity:1}51.200%{opacity:0.35}100.000%{opacity:0.35}}
+#di2{animation:k_di2 30.0s linear infinite;}
+@keyframes k_eq{0.000%{opacity:0}53.667%{opacity:0}53.700%{opacity:1}100.000%{opacity:1}}
+#eq{animation:k_eq 30.0s linear infinite;}
+@keyframes k_ebar{0.000%{opacity:0;transform:translateY(0);fill:#283457}56.333%{opacity:0;transform:translateY(0);fill:#283457}56.367%{opacity:1;transform:translateY(0);fill:#283457}59.333%{opacity:1;transform:translateY(0);fill:#283457}59.367%{opacity:1;transform:translateY(24px);fill:#283457}63.000%{opacity:1;transform:translateY(24px);fill:#283457}63.033%{opacity:1;transform:translateY(24px);fill:#7aa2f7}63.667%{opacity:1;transform:translateY(24px);fill:#7aa2f7}63.700%{opacity:1;transform:translateY(24px);fill:#1f3a2c}100.000%{opacity:1;transform:translateY(24px);fill:#1f3a2c}}
+#ebar{animation:k_ebar 30.0s linear infinite;}
+@keyframes k_eptr{0.000%{opacity:0;transform:translateY(0)}56.333%{opacity:0;transform:translateY(0)}56.367%{opacity:1;transform:translateY(0)}59.333%{opacity:1;transform:translateY(0)}59.367%{opacity:1;transform:translateY(24px)}100.000%{opacity:1;transform:translateY(24px)}}
+#eptr{animation:k_eptr 30.0s linear infinite;}
+@keyframes k_ei0{0.000%{opacity:0}54.333%{opacity:0}54.367%{opacity:1}63.833%{opacity:1}63.867%{opacity:0.35}100.000%{opacity:0.35}}
+#ei0{animation:k_ei0 30.0s linear infinite;}
+@keyframes k_ei1{0.000%{opacity:0;fill:#c0caf5}54.833%{opacity:0;fill:#c0caf5}54.867%{opacity:1;fill:#c0caf5}63.667%{opacity:1;fill:#c0caf5}63.700%{opacity:1;fill:#9ece6a}100.000%{opacity:1;fill:#9ece6a}}
+#ei1{animation:k_ei1 30.0s linear infinite;}
+@keyframes k_eck{0.000%{opacity:0}63.833%{opacity:0}63.867%{opacity:1}100.000%{opacity:1}}
+#eck{animation:k_eck 30.0s linear infinite;}
+@keyframes k_ei2{0.000%{opacity:0}55.333%{opacity:0}55.367%{opacity:1}63.833%{opacity:1}63.867%{opacity:0.35}100.000%{opacity:0.35}}
+#ei2{animation:k_ei2 30.0s linear infinite;}
+@keyframes k_okck{0.000%{opacity:0}66.667%{opacity:0}66.700%{opacity:1}100.000%{opacity:1}}
+#okck{animation:k_okck 30.0s linear infinite;}
+@keyframes k_cokr{0.000%{width:0}66.667%{width:0;animation-timing-function:steps(36,end)}71.333%{width:347.6px}100.000%{width:347.6px}}
+#cokr{animation:k_cokr 30.0s linear infinite;}
+@keyframes k_fin{0.000%{opacity:0}72.667%{opacity:0}72.700%{opacity:1}100.000%{opacity:1}}
+#fin{animation:k_fin 30.0s linear infinite;}
+@keyframes k_cclr{0.000%{width:0}90.000%{width:0;animation-timing-function:steps(5,end)}92.000%{width:50.0px}100.000%{width:50.0px}}
+#cclr{animation:k_cclr 30.0s linear infinite;}
+@keyframes k_curpos{0.000%{transform:translateX(0)}90.000%{transform:translateX(0);animation-timing-function:steps(5,end)}92.000%{transform:translateX(48px)}100.000%{transform:translateX(48px)}}
+#curpos{animation:k_curpos 30.0s linear infinite;}
+#cur{animation:blink 1s steps(1,end) infinite;}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes k_gB{0.000%{opacity:0}31.000%{opacity:0}31.033%{opacity:1}95.333%{opacity:1}95.367%{opacity:0}100.000%{opacity:0}}
+#gB{animation:k_gB 30.0s linear infinite;}
+</style>
+<defs><clipPath id="ca1"><rect id="ca1r" x="58.8" y="56" height="26" width="0"/></clipPath><clipPath id="ca2"><rect id="ca2r" x="58.8" y="152" height="26" width="0"/></clipPath><clipPath id="cb1"><rect id="cb1r" x="58.8" y="56" height="26" width="0"/></clipPath><clipPath id="cok"><rect id="cokr" x="52" y="272" height="26" width="0"/></clipPath><clipPath id="ccl"><rect id="cclr" x="58.8" y="296" height="26" width="0"/></clipPath></defs>
+<rect x="1" y="1" width="718" height="338" rx="12" fill="#1a1b26" stroke="#3b4261" stroke-width="2"/>
+<path d="M1 13 a12 12 0 0 1 12 -12 h694 a12 12 0 0 1 12 12 v28 h-718 z" fill="#16161e"/>
+<circle cx="26" cy="21" r="6" fill="#f7768e"/><circle cx="48" cy="21" r="6" fill="#e0af68"/><circle cx="70" cy="21" r="6" fill="#9ece6a"/>
+<text class="chrome" x="360" y="26" text-anchor="middle" fill="#565f89" style="font-size:13px">ZFDX55 ~ zsh</text>
+<g id="gA">
+<text id="a1p" class="prompt" x="30" y="74" >&gt;_ </text>
+<g clip-path="url(#ca1)">
+<text id="ca1t" class="cmd" x="58.8" y="74" >sudo rm -yyy windows</text>
+</g>
+<rect id="barbg" x="30" y="86" width="300" height="12" rx="2" fill="none" stroke="#3b4261" stroke-width="1.5"/>
+<rect id="bar" x="31" y="87" width="0" height="10" fill="#f7768e"/>
+<text id="tk0" class="rm" x="30" y="122" >removed C:\Windows\System32</text>
+<text id="tk1" class="rm" x="30" y="122" >removed C:\Windows\explorer.exe</text>
+<text id="tk2" class="rm" x="30" y="122" >removed C:\Windows\WinSxS</text>
+<text id="tk3" class="rm" x="30" y="122" >removed C:\Windows\Fonts</text>
+<text id="tk4" class="rm" x="30" y="122" >removed C:\Windows\Temp</text>
+<text id="tk5" class="rm" x="30" y="122" >removed C:\Windows\regedit.exe</text>
+<text id="tk6" class="rm" x="30" y="122" >removed C:\Windows\notepad.exe</text>
+<text id="tk7" class="rm" x="30" y="122" >removed C:\Program Files\Edge</text>
+<text id="tk8" class="rm" x="30" y="122" >removed C:\Windows\SysWOW64</text>
+<text id="tk9" class="rm" x="30" y="122" >removed C:\Users\Default</text>
+<text id="tk10" class="rm" x="30" y="122" >removed C:\Windows\Cursors</text>
+<text id="tk11" class="rm" x="30" y="122" >removed C:\Windows\Logs</text>
+<text id="tk12" class="rm" x="30" y="122" >removed C:\Windows\Web\Wallpaper</text>
+<text id="tk13" class="rm" x="30" y="122" >removed C:\Windows\Boot</text>
+<text id="tk14" class="rm" x="30" y="122" >removed C:\Windows\INF</text>
+<text id="tk15" class="rm" x="30" y="122" >removed C:\Windows\bloat.dll</text>
+<text id="o1" class="o1" x="30" y="122" >windows got removed</text>
+<text id="o2" class="o2" x="30" y="146" >no slop remains</text>
+<text id="a2p" class="prompt" x="30" y="170" >&gt;_ </text>
+<g clip-path="url(#ca2)">
+<text id="ca2t" class="cmd" x="58.8" y="170" >clear</text>
+</g>
+</g>
+<g id="gB">
+<text id="b1p" class="prompt" x="30" y="74" >&gt;_ </text>
+<g clip-path="url(#cb1)">
+<text id="cb1t" class="cmd" x="58.8" y="74" >sudo install linux</text>
+</g>
+<text id="dq" class="q" x="30" y="98" >choose your distro:</text>
+<rect id="dbar" x="24" y="106" width="330" height="23" rx="4" fill="#283457"/>
+<text id="dptr" class="prompt" x="34" y="122">&gt;</text>
+<text id="di0" class="item" x="58" y="122" >Arch</text>
+<text id="di1" class="item" x="58" y="146" >Fedora</text>
+<path id="dck" d="M129.6 141 L133.6 145 L140.6 135" fill="none" stroke="#9ece6a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="di2" class="item" x="58" y="170" >Debian</text>
+<text id="eq" class="q" x="30" y="194" >choose desktop environment:</text>
+<rect id="ebar" x="24" y="202" width="330" height="23" rx="4" fill="#283457"/>
+<text id="eptr" class="prompt" x="34" y="218">&gt;</text>
+<text id="ei0" class="item" x="58" y="218" >GNOME</text>
+<text id="ei1" class="item" x="58" y="242" >Plasma</text>
+<path id="eck" d="M129.6 237 L133.6 241 L140.6 231" fill="none" stroke="#9ece6a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="ei2" class="item" x="58" y="266" >Hyprland</text>
+<path id="okck" d="M30 285 L34 289 L41 279" fill="none" stroke="#9ece6a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#cok)"><text id="oktxt" class="ok" x="52" y="290">everything ready, you are good to go</text></g>
+<g id="fin"><text class="prompt" x="30" y="314">&gt;_ </text><g clip-path="url(#ccl)"><text class="cmd" x="58.8" y="314">clear</text></g><g id="curpos"><rect id="cur" x="58.8" y="300" width="10" height="18" fill="#7dcfff"/></g></g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplYTA2ZjJkMC01NjI4LTQ1YWUtYTRmZS01ODI0ZjIwNGMzMDUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOgPPPVkk9BoG0eEU0Oe1jEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiOTAxM2U4MS0xY2U2LTRiYzYtODY5Ny0xNjZhNDhmYTIzZDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo896Ui0wXzGeeVGdd5Avd6gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgglOUaPDSqRMeKNYvXknM8jEyrHeIL7/4PYrDDBuJwoDWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIoJJ233vCwCHGAZ/tFLafEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJJuWveRgSgUaduT7hnKTbaanlBwet+2ADO6cMh+S2AuZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTdoZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVhMDZmMmQwLTU2MjgtNDVhZS1hNGZlLTU4MjRmMjA0YzMwNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg5MGMyZDgzLTNmNWItNDk3Yi04OWVjLTBmZDMyMTNiMWI1MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCU5Ro8NKpEx4o1i9eSczyMTKsd4gvv/g9isMMG4nCgNaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggk8EoshrivIOyETowfOZzS81LjYZrOi3EvqbowCzUln+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggaLDIFS7/ZHEeuz9U0RfwoOJyGvO/eW/12PsfKDwEz290Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPwIUsOsC+hGy63iUWhIPviWiZqCEWqayH/8qZPGhY/CEWgebA9joPQyLRpyoSl5PxIOMaqW6m4Kb5R+u3tW8VU=</c2pa:manifest></metadata></svg>

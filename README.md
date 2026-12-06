@@ -1,14 +1,6 @@
-<!-- ============================================================
-  HOW TO USE
-  1. Create a PUBLIC repo named exactly like your username
-  2. Upload BOTH files to the repo root: README.md and terminal.svg
-  3. Replace every  ZFDX55 / YOUR_NAME / FRIEND_x  below
-  4. In terminal.svg, replace YOUR_NAME too (and edit the text lines if you like)
-  ============================================================ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Hi%2C%20I'm%20YOUR_NAME&fontColor=ffffff&fontSize=52&fontAlignY=40&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Always%20Learning&descSize=20&descAlignY=60&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Hi%2C%20I'm%20ZFDX55&fontColor=ffffff&fontSize=52&fontAlignY=40&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Always%20Learning&descSize=20&descAlignY=60&animation=fadeIn" alt="header" />
 
 <!-- Blinking terminal (file: terminal.svg) -->
 <img src="./terminal.svg" width="720" alt="terminal" />
@@ -23,41 +15,17 @@
 
 <br/>
 
-## 👨‍💻 About Me
-
-```js
-const me = {
-  name: "YOUR_NAME",
-  role: "Full-Stack Developer",
-  location: "Giza, Egypt 🇪🇬",
-  currentlyBuilding: "Your cool project here",
-  currentlyLearning: ["System Design", "AI Engineering"],
-  openTo: ["Collaboration", "Open source", "Interesting problems"],
-  funFact: "I debug better after midnight 🌙",
-};
-```
-
-<br/>
-
 ## 🛠️ Tech Stack
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,go,rust,php&perline=8" alt="languages" />
+<img src="https://skillicons.dev/icons?i=ts,py,java,cpp,c,go,rust,bash&perline=8" alt="languages" />
 
-**Frontend**
+**Dev & Tools**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css,sass,vite&perline=8" alt="frontend" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,postgres,mysql,mongodb,redis&perline=8" alt="backend" />
-
-**DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,aws,nginx,vscode&perline=8" alt="tools" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,linux,nginx,neovim&perline=7" alt="dev and tools" />
 
 </div>
 
@@ -88,10 +56,10 @@ const me = {
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/FRIEND_1"><img src="https://github.com/FRIEND_1.png?size=100" width="90" height="90" alt="FRIEND_1" /><br/><sub><b>@FRIEND_1</b></sub></a></td>
-    <td align="center"><a href="https://github.com/FRIEND_2"><img src="https://github.com/FRIEND_2.png?size=100" width="90" height="90" alt="FRIEND_2" /><br/><sub><b>@FRIEND_2</b></sub></a></td>
-    <td align="center"><a href="https://github.com/FRIEND_3"><img src="https://github.com/FRIEND_3.png?size=100" width="90" height="90" alt="FRIEND_3" /><br/><sub><b>@FRIEND_3</b></sub></a></td>
-    <td align="center"><a href="https://github.com/FRIEND_4"><img src="https://github.com/FRIEND_4.png?size=100" width="90" height="90" alt="FRIEND_4" /><br/><sub><b>@FRIEND_4</b></sub></a></td>
+    <td align="center"><a href="https://github.com/3mrkhalid"><img src="https://github.com/3mrkhalid.png?size=100" width="90" height="90" alt="3mrkhalid" /><br/><sub><b>@3mrkhalid</b></sub></a></td>
+    <td align="center"><a href="https://github.com/sdmx44"><img src="https://github.com/sdmx44.png?size=100" width="90" height="90" alt="sdmx44" /><br/><sub><b>@sdmx44</b></sub></a></td>
+    <td align="center"><a href="https://github.com/tawfikdageeked"><img src="https://github.com/tawfikdageeked.png?size=100" width="90" height="90" alt="tawfikdageeked" /><br/><sub><b>@tawfikdageeked</b></sub></a></td>
+    <td align="center"><a href="https://github.com/Youssefay-cloud"><img src="https://github.com/Youssefay-cloud.png?size=100" width="90" height="90" alt="Youssefay-cloud" /><br/><sub><b>@Youssefay-cloud</b></sub></a></td>
   </tr>
 </table>
 
@@ -105,10 +73,8 @@ const me = {
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://twitter.com/YOUR_TWITTER"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+<a href="https://github.com/ZFDX55"><img src="https://img.shields.io/badge/GitHub-ZFDX55-7aa2f7?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
+<a href="mailto:ziadzfds55@gmail.com"><img src="https://img.shields.io/badge/Email-ziadzfds55%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
