@@ -2,7 +2,7 @@
   HOW TO USE
   1. Create a PUBLIC repo named exactly like your username
   2. Upload BOTH files to the repo root: README.md and terminal.svg
-  3. Replace every  YOUR_USERNAME / YOUR_NAME / FRIEND_x  below
+  3. Replace every  ZFDX55 / YOUR_NAME / FRIEND_x  below
   4. In terminal.svg, replace YOUR_NAME too (and edit the text lines if you like)
   ============================================================ -->
 
@@ -15,9 +15,9 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=2c5364&style=for-the-badge" alt="profile views" />
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=2c5364" alt="followers" />
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&color=2c5364" alt="stars" />
+<img src="https://komarev.com/ghpvc/?username=ZFDX55&label=Profile%20views&color=2c5364&style=for-the-badge" alt="profile views" />
+<img src="https://img.shields.io/github/followers/ZFDX55?style=for-the-badge&logo=github&color=2c5364" alt="followers" />
+<img src="https://img.shields.io/github/stars/ZFDX55?style=for-the-badge&logo=github&color=2c5364" alt="stars" />
 
 </div>
 
@@ -67,16 +67,16 @@ const me = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&include_all_commits=true&count_private=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&langs_count=8" alt="top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ZFDX55&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&include_all_commits=true&count_private=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZFDX55&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&langs_count=8" alt="top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=1a1b26" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=ZFDX55&theme=tokyonight&hide_border=true&background=1a1b26" alt="streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph&bg_color=1a1b26" alt="activity graph" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZFDX55&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph&bg_color=1a1b26" alt="activity graph" width="100%" />
 
 </div>
 
