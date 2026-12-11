@@ -50,6 +50,22 @@
 
 <br/>
 
+## ✨ Check This Out
+
+<div align="center">
+
+<a href="https://qaf.ai/">
+  <img src="https://www.google.com/s2/favicons?domain=qaf.ai&sz=128" width="90" height="90" alt="Qaf logo" />
+</a>
+
+<h3>Try <a href="https://qaf.ai/">Qaf</a></h3>
+
+<sub>An Islamic AI assistant to learn, reflect, and ask questions about Islam.</sub>
+
+</div>
+
+<br/>
+
 ## 🫂 My Friends on GitHub
 
 <div align="center">
@@ -79,3 +95,4 @@
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2c5364,50:203a43,100:0f2027&section=footer" alt="footer" />
+</document_content>
